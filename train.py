@@ -25,7 +25,7 @@ def load_data(filepath: str = "data/ai4i2020.csv"):
 def train_model(X_train, y_train):
     model = RandomForestClassifier(
         n_estimators=50,
-        max_depth=2,
+        max_depth=10,
         random_state=42,
     )
     model.fit(X_train, y_train)
